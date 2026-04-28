@@ -14,10 +14,6 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{1853ADCB-57CB-4A43-9E66-5A2E6B704DB6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{1853ADCB-57CB-4A43-9E66-5A2E6B704DB6}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{1853ADCB-57CB-4A43-9E66-5A2E6B704DB6}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{1853ADCB-57CB-4A43-9E66-5A2E6B704DB6}.Release|Any CPU.Build.0 = Release|Any CPU
 		{083D10AF-7062-4517-9B73-1837716552BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{083D10AF-7062-4517-9B73-1837716552BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{083D10AF-7062-4517-9B73-1837716552BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
